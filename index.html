@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gutierrez Comunicação</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head> 
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <img src="imagens/logo.png" alt="Gutierrez Comunicação" class="logo" id="logoBtn">
+    <button id="menuBtn">☰</button>
+
+    <!-- navigation placed inside header for desktop layout -->
+    <nav id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <h2>Destaque sua marca com comunicação visual profissional</h2>
+    <p>Fachadas, adesivos, envelopamento e impressão em grande formato.</p>
+    <button id="whatsappBtn">Solicitar Orçamento</button>
+  </section>
+
+  <!-- ================= SERVIÇOS ================= -->
+  <section id="servicos" class="section">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Fachadas Comerciais</h3>
+        <p>Projetos personalizados que valorizam sua empresa.</p>
+      </div>
+
+      <div class="card">
+        <h3>Envelopamento</h3>
+        <p>Transforme seu veículo em mídia ambulante.</p>
+      </div>
+
+      <div class="card">
+        <h3>Placas e Letreiros</h3>
+        <p>Alta durabilidade e acabamento profissional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PORTFÓLIO ================= -->
+  <section id="portfolio" class="section portfolio-section">
+    <h2>Nossos Trabalhos</h2>
+    <p class="portfolio-intro">Showcase de projetos que transformaram marcas e geraram resultados.</p>
+
+    <!-- categoria filtros -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="fachada">Fachadas</button>
+      <button class="filter-btn" data-filter="envelopamento">Envelopamento</button>
+      <button class="filter-btn" data-filter="placas">Placas & Letreiros</button>
+    </div>
+
+    <!-- gallery populated by script; each item will have a caption and hover effect -->
+    <div id="galeria" class="galeria"></div>
+  </section>
+
+  <!-- lightbox modal for portfolio images -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <img src="" alt="" />
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCategory" class="category-badge"></span>
+      </div>
+    </div>
+    <button id="lightboxClose" aria-label="Fechar">×</button>
+  </div>
+
+  <!-- ================= SOBRE ================= -->
+  <section id="sobre" class="section about-section">
+    <div class="about-header">
+      <h2>Sobre a Gutierrez Comunicação</h2>
+      <p class="about-lead">
+        Há mais de uma década, transformamos ideias em impacto visual. Somos especialistas em comunicação visual estratégica,
+        ajudando empresas a se destacarem no mercado com profissionalismo, criatividade e excelência.
+      </p>
+    </div>
+
+    <div class="about-stats">
+      <div class="stat-card">
+        <span class="stat-number">10+</span>
+        <span class="stat-label">Anos de Experiência</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Projetos Realizados</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">250+</span>
+        <span class="stat-label">Clientes Satisfeitos</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number">99%</span>
+        <span class="stat-label">Taxa de Satisfação</span>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <div class="about-block">
+        <div class="block-icon">🎯</div>
+        <h3>Nossa Missão</h3>
+        <p>
+          Potencializar marcas através de soluções visuais inovadoras e impactantes, 
+          entregando qualidade premium com prazo garantido.
+        </p>
+      </div>
+      <div class="about-block">
+        <div class="block-icon">✨</div>
+        <h3>Nossos Valores</h3>
+        <ul class="values-list">
+          <li><strong>Qualidade:</strong> Premium em tudo que fazemos</li>
+          <li><strong>Agilidade:</strong> Entrega rápida e eficiente</li>
+          <li><strong>Inovação:</strong> Sempre em busca de novas soluções</li>
+          <li><strong>Transparência:</strong> Comunicação clara com clientes</li>
+        </ul>
+      </div>
+      <div class="about-block">
+        <div class="block-icon">🏆</div>
+        <h3>Por que Escolher a Gente?</h3>
+        <ul class="benefits-list">
+          <li>✓ Portfólio comprovado com grandes marcas</li>
+          <li>✓ Equipe especializada e criativa</li>
+          <li>✓ Orçamento personalizado e competitivo</li>
+          <li>✓ Suporte pós-venda e manutenção</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="about-cta">
+      <p>Vamos transformar sua marca em destaque visual?</p>
+      <button id="whatsappBtn3" class="btn-primary">Agende uma Consultoria Gratuita</button>
+    </div>
+  </section>
+
+  <!-- ================= LOCALIZAÇÃO ================= -->
+  <section id="localizacao" class="section location-section">
+    <div class="location-container">
+      <div class="location-info">
+        <h2>Visite-nos</h2>
+        <p class="location-lead">Estamos localizados em Rudge Ramos, São Bernardo do Campo. Venha conhecer nossos trabalhos!</p>
+        <div class="location-details">
+          <div class="detail-item">
+            <span class="detail-icon">📍</span>
+            <div>
+              <strong>Endereço</strong>
+              <p>Rua Higeanópolis, 20<br>Rudge Ramos, São Bernardo do Campo - SP</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">📞</span>
+            <div>
+              <strong>Telefone</strong>
+              <p><a href="tel:+5511976905426">(11) 97690-5426</a></p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">🕒</span>
+            <div>
+              <strong>Horário</strong>
+              <p>Segunda a Sexta<br>09h às 18h</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="location-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d913.6779273362089!2d-46.57097395851767!3d-23.65049331913475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce4339d790e5ed%3A0xd289319244fa6f10!2sGutierrez%20Comunica%C3%A7%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1772681405237!5m2!1spt-BR!2sbr" 
+          width="100%" 
+          height="500" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map-iframe">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section id="contato" class="section contact-section">
+    <h2>Entre em Contato</h2>
+    <p class="contact-intro">Transforme sua visão em realidade com nossa expertise em comunicação visual.</p>
+
+    <div class="contact-grid">
+      <!-- Endereço -->
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h3>Localização</h3>
+        <p>Rua Higeanópolis, 20<br>Rudge Ramos, São Bernardo</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="contact-link">Ver no Mapa</a>
+      </div>
+
+      <!-- Email -->
+      <div class="contact-card">
+        <div class="contact-icon">📧</div>
+        <h3>Email</h3>
+        <p>ronaldo@gutierrezcomunicacao.com.br</p>
+        <a href="mailto:ronaldo@gutierrezcomunicacao.com.br" class="contact-link">Enviar Email</a>
+      </div>
+
+      <!-- Telefone -->
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <h3>Telefone</h3>
+        <p>(11) 97690-5426</p>
+        <a href="tel:+5511976905426" class="contact-link">Ligar</a>
+      </div>
+
+      <!-- Horário -->
+      <div class="contact-card">
+        <div class="contact-icon">🕒</div>
+        <h3>Horário</h3>
+        <p>Segunda a Sexta<br>09h às 18h</p>
+        <span class="status-badge">Atendemos agora</span>
+      </div>
+    </div>
+
+    <div class="contact-cta">
+      <button id="whatsappBtn2" class="btn-primary">Solicitar Orçamento via WhatsApp</button>
+      <p class="contact-subtext">Resposta em até 2 horas</p>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>© 2024 Gutierrez Comunicação - Todos os direitos reservados</p>
+  </footer>
+
+  <!-- ================= MODAL CHAT FALE CONOSCO ================= -->
+  <div id="chatModal" class="chat-modal" aria-hidden="true">
+    <div class="chat-modal-content">
+      <div class="chat-header">
+        <h3>Fale Conosco</h3>
+        <button id="chatClose" aria-label="Fechar">×</button>
+      </div>
+      <div class="chat-body">
+        <p>Olá! Como podemos ajudar você hoje?</p>
+        <div class="chat-options">
+          <button id="btnEmail" class="chat-option">
+            <span class="chat-icon">📧</span>
+            Enviar Email
+          </button>
+          <button id="btnWhatsApp" class="chat-option">
+            <span class="chat-icon">💬</span>
+            Mensagem no WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BOTÃO WHATSAPP FLUTUANTE ================= -->
+  <button class="whatsapp-float" id="faleConoscoBtn" aria-label="Fale Conosco">
+    <span class="tooltip">Fale Conosco</span>
+
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="white">
+      <path d="M16.002 3C9.373 3 4 8.373 4 15.002c0 2.643.86 5.08 2.32 7.058L4 29l7.18-2.26A11.94 11.94 0 0 0 16.002 27C22.63 27 28 21.627 28 15.002 28 8.373 22.63 3 16.002 3z"/>
+    </svg>
+  </button>
+
+  <!-- JS no final para melhor performance -->
+  <script src="script.js"></script>
+</body>
+</html>
